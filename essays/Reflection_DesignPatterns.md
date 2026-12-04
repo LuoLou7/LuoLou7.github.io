@@ -1,4 +1,3 @@
-
 ---
 layout: essay
 type: essay
@@ -10,7 +9,6 @@ labels:
   - ICS 314
   - Design Patterns
 ---
-
 
 <img width="200px" class="rounded float-start pe-4" src="../img/Design_pattern.jpg">
 
