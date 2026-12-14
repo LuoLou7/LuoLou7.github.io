@@ -29,7 +29,7 @@ Our total time working on milestone 1 issues is 750 minutes or about 12 and a ha
 
 Screenshot of Consonant Soup Github [milestone 1](https://github.com/orgs/Consonant-Soup/projects/5) project board:
 
-<img width="500px" class="rounded float-start pe-4" src="../img/M1_ProjectBoard.png">
+<img width="500px" class="rounded d-block pe-4" src="../img/M1_ProjectBoard.png">
 
 ## Milestone 2
 
@@ -43,7 +43,7 @@ Our total time working on milestone 1 issues is 685 minutes or about 11 and a ha
 
 Screenshot of Consonant Soup Github [milestone 2](https://github.com/orgs/Consonant-Soup/projects/6) project board:
 
-<img width="500px" class="rounded float-start pe-4" src="../img/M2_ProjectBoard.png">
+<img width="500px" class="rounded d-block pe-4" src="../img/M2_ProjectBoard.png">
 
 
 ## Milestone 3
@@ -56,9 +56,12 @@ Our total time working on milestone 1 issues is 915 minutes or about 15 and a ha
 
 Screenshot of Consonant Soup Github [milestone 3](https://github.com/orgs/Consonant-Soup/projects/8/views/1) project board
 
-<img width="500px" class="rounded float-start pe-4" src="../img/M3_ProjectBoard.png">
+<img width="500px" class="rounded d-block pe-4" src="../img/M3_ProjectBoard.png">
 
 
+
+
+<img width="500px" class="rounded float-start pe-4" src="../img/consonant_soup.jpg">
 ## Team Effort
 Each team member contributed significantly to creating this website and resolving issues in our project boards. Each team member are assigned a page from milestone 1 to implement, add functioanility to in milestone 2, and clean up and added additional features in milestone 3. A challenge that the team did go through was merging each of our branches before milestone 2. Other than that, each team member adhered to the contract and put a lot of time and effort into finalizing the website. 
 
