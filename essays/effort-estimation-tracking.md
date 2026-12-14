@@ -19,6 +19,9 @@ For our project, we came up with a website that lets students search for study s
 
 Mockup page ideas from our proposal includes a homepage, login/sign up page, subsection for each user to note current conditions of the spot, page for submitting new spot locations, scheduling, current study group, admin homepage, and a page for nearby transit arrivals. 
 
+
+
+
 ## Milestone 1 
 
 For milestone 1, we spent a lot of time implementing at least 5 mockups. In our project board we have a total of 6 mockup pages implemented. This includes the login/signup page, profile, transit, study spot page, schedule page, and homepage. These mockups' coding and non-coding time ranges from 20-30 minutes to 40-75 minutes. Some mockups require a little bit more brainstorming than the others. 
@@ -64,6 +67,8 @@ Screenshot of Consonant Soup Github [milestone 3](https://github.com/orgs/Conson
 <img width="200px" class="rounded float-start pe-4" src="../img/consonant_soup.jpg">
 ## Team Effort
 Each team member contributed significantly to creating this website and resolving issues in our project boards. Each team member are assigned a page from milestone 1 to implement, add functioanility to in milestone 2, and clean up and added additional features in milestone 3. A challenge that the team did go through was merging each of our branches before milestone 2. Other than that, each team member adhered to the contract and put a lot of time and effort into finalizing the website. 
+
+
 
 
 ## Project Effort Estimation and Tracking 
