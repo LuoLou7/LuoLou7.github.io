@@ -15,7 +15,7 @@ labels:
 
 ## Initial Proprosal for Study Spottah
 
-For our project, we came up with a website that lets students search for study spots around campus. Students will be able to view and filter a list of study spots, making it easy to find the exact study spot they are looking for. Some functionality we initially proposed for this website includes having a list of study spots for students to browse through and tagged with different descriptors, being able to report a new spot that has not yet been added to the website, and leave comments about the quality of the study spot. Our team later decided on the name Study Spottah. 
+For our project, we came up with a website that lets students search for study spots around campus. Students will be able to view and filter a list of study spots, making it easy to find the exact study spot they are looking for. Some functionality we initially proposed for this website includes having a list of study spots for students to browse through and tagged with different descriptors, being able to report a new spot that has not yet been added to the website, and leave comments about the quality of the study spot. Our team later decided on the name [Study Spottah](https://consonant-soup.github.io/). 
 
 Mockup page ideas from our proposal includes a homepage, login/sign up page, subsection for each user to note current conditions of the spot, page for submitting new spot locations, scheduling, current study group, admin homepage, and a page for nearby transit arrivals. 
 
@@ -27,7 +27,7 @@ Another important task in milestone 1 is making our organization’s homepage, m
 
 Our total time working on milestone 1 issues is 750 minutes or about 12 and a half hours. 
 
-Screenshot of Consonant Soup Github [milestone_1](https://github.com/orgs/Consonant-Soup/projects/5) project board:
+Screenshot of Consonant Soup Github [milestone 1](https://github.com/orgs/Consonant-Soup/projects/5) project board:
 
 <img width="500px" class="rounded float-start pe-4" src="../img/M1_ProjectBoard.png">
 
@@ -41,7 +41,7 @@ A bit of feedback from the class includes rethinking the color scheme to integra
 
 Our total time working on milestone 1 issues is 685 minutes or about 11 and a half hours. 
 
-Screenshot of Consonant Soup Github [milestone_2](https://github.com/orgs/Consonant-Soup/projects/6) project board:
+Screenshot of Consonant Soup Github [milestone 2](https://github.com/orgs/Consonant-Soup/projects/6) project board:
 
 <img width="500px" class="rounded float-start pe-4" src="../img/M2_ProjectBoard.png">
 
@@ -54,7 +54,7 @@ A functionality that we completely did not think about until we finalized the we
 
 Our total time working on milestone 1 issues is 915 minutes or about 15 and a half hours. 
 
-Screenshot of Consonant Soup Github [milestone_3](https://github.com/orgs/Consonant-Soup/projects/8/views/1) project board
+Screenshot of Consonant Soup Github [milestone 3](https://github.com/orgs/Consonant-Soup/projects/8/views/1) project board
 
 <img width="500px" class="rounded float-start pe-4" src="../img/M3_ProjectBoard.png">
 
