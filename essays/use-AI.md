@@ -3,7 +3,7 @@ layout: essay
 type: essay
 title: "Reflecting on AI use in Software Engineering"
 # All dates must be YYYY-MM-DD format!
-date: 2026-12-13
+date: 2026-12-15
 published: true
 labels:
   - ICS 314
