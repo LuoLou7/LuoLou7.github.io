@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "Reflecting on AI use in Software Engineering"
+title: "A Student’s Perspective on AI in Software Engineering"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-15
 published: true
