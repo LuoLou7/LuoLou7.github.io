@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/micromouse/micromouse-square.jpg
+image: ../img/ss_1.png
 title: "Study Spottah"
 date: 2026
 published: True
@@ -23,4 +23,4 @@ Study Spotahh is a website made for UH Manoa students. Students can use Study Sp
 This project is the first project I made where I am part of a team. I learned a lot during the four weeks we were building this project. I learned the advantages of adapting a agile developement especially for big projects where we need feedbacks of users to ensure that all features works as intended. Thoughout the development of the project, I learned that there is so many ways you can make a website. There are various ways we could've made and strucucture the website, forms, ways of uploading study study spots, colors and design. 
 
 <hr>
-Source: <a href="https://github.com/Consonant-Soup/Study-spottah"><i class="large github icon "></i>LConsonant-Soup/Study-spottah</a>
+Source: <a href="https://github.com/Consonant-Soup/Study-spottah"><i class="large github icon "></i>Consonant-Soup/Study-spottah</a>

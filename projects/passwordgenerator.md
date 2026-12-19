@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/micromouse/micromouse-square.jpg
+image: ../img/pass.png
 title: "Password Generator"
 date: 2026
 published: True

@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/micromouse/micromouse-square.jpg
+image: ../img/file_3.png
 title: "File Organizer"
 date: 2026
 published: True
