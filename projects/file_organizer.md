@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: ../img/file_3.png
+image: ../img/file_4.png
 title: "File Organizer"
 date: 2026
 published: True

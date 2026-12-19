@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: ../img/ss_1.png
+image: ../img/ss_3.png
 title: "Study Spottah"
 date: 2026
 published: True
